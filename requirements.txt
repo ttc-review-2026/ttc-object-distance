@@ -1,0 +1,8 @@
+numpy
+scipy
+opencv-python
+torch
+torchvision
+ultralytics        # AGPL-3.0
+# UniDepth is NOT on PyPI: git clone https://github.com/lpiccinelli-eth/UniDepth && pip install -e UniDepth
+# (CC BY-NC 4.0 - non-commercial)
